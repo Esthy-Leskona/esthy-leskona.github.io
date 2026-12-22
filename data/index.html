@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Esthy Leskona data analyst</title>
+<meta name="description" content="Data analyst portfolio of Esthy Belinda Leskona: Power BI dashboards, SQL, Power Query and Excel models.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#27445c;--line:#d5e6f3;--mute:#7f9bb0;--peach:#f5a983;--sky:#7ab8e2;--rust:#b4532a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#e4f1fb;color:var(--ink);font:17px/1.6 Nunito,Arial,sans-serif;overflow-x:clip}
+.page{max-width:1080px;margin:auto;padding:0 20px 56px}
+h1,h2,h3{font-weight:800;margin:0}h1{font-size:clamp(36px,5vw,54px);line-height:1.08}h2{font-size:34px;line-height:1.2;margin-bottom:18px}h3{font-size:18px}
+p{margin:12px 0 0;max-width:66ch}a{color:inherit}:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px 0}nav a{display:flex;align-items:center;min-height:44px;font-weight:700}
+.hi{background:#a9d3f0;border-radius:32px;padding:44px clamp(22px,4vw,48px)}.role{font-size:20px;font-weight:700;margin-top:10px}
+.c{background:#fff;border-radius:24px;padding:26px}.c>:first-child{margin-top:0}.p{background:#ffdcc9;font-size:20px;font-weight:700}.top .p{display:flex;align-items:center}.p p{margin:0}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.top{grid-template-columns:minmax(0,3fr) minmax(0,2fr);margin-top:24px}
+section{margin-top:52px}.lead{margin:-8px 0 18px}.c+.c,.c+.g,.g+.c{margin-top:24px}.g>.c+.c{margin-top:0}.cols>div{display:flex;flex-direction:column}.cols .c:last-child{flex:1}
+ul{margin:12px 0 0;padding-left:22px}li{margin:6px 0}li::marker{color:var(--rust)}
+.key{font-size:20px;font-weight:700;line-height:1.4}.key b{white-space:nowrap;color:var(--rust);font-weight:800}.note{font-size:15px}
+dl{display:grid;grid-template-columns:200px minmax(0,1fr);gap:12px 24px;margin:0}dt{font-weight:700}dd{margin:0}dl.gap{margin-top:22px}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:16px;font-variant-numeric:tabular-nums}th,td{padding:9px 0 9px 8px;text-align:right;border-bottom:1px solid var(--line)}th{font-weight:700}tr>:first-child{text-align:left;padding-left:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}button{font:700 16px Nunito,Arial,sans-serif;min-height:44px;padding:4px 18px;border:0;border-radius:22px;background:#e4f1fb;color:var(--ink);cursor:pointer}button[aria-pressed=true]{background:var(--peach)}
+.plot{margin-top:16px}.plot svg{display:block;width:100%;height:270px;touch-action:pan-y}svg text{font:14px Nunito,Arial,sans-serif;fill:currentColor}
+.read{font-size:15px;min-height:25px;max-width:none}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}.kp .big{font-size:28px;font-weight:800;line-height:1.2}.kp p{margin:2px 0 0;font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:2px 18px;margin:12px 0;font-size:15px}.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;background:var(--c)}
+.a{--c:var(--sky)}.b{--c:var(--ink)}.c2{--c:var(--peach)}.d{--c:#88a0b3}
+.yr{margin-top:14px;font-weight:700}
+.bar{display:grid;grid-template-columns:36px minmax(0,1fr) 54px;gap:10px;align-items:center;margin:6px 0;font-size:16px;font-variant-numeric:tabular-nums}.bar>div{display:flex;gap:2px;height:18px}.bar i{display:block;height:100%;background:var(--c)}.bar i:last-child{border-radius:0 7px 7px 0}.bar b{text-align:right;font-weight:400}
+#ads .bar{height:36px;margin:0}#ads .bar>div{height:22px}
+.split{margin-top:18px}.split>b{font-weight:700}.split>div{display:flex;gap:2px;margin-top:6px}.split i{display:block;font-style:normal;font-weight:700;background:var(--c);padding:10px;white-space:nowrap}.split i:first-child{border-radius:10px 0 0 10px}.split i:last-child{border-radius:0 10px 10px 0}.split .b{padding-inline:0}.split p{max-width:none}
+.net{display:grid;grid-template-columns:40px minmax(0,1fr) 60px 60px;gap:10px;align-items:center;font-size:16px;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line);padding:5px 0}.net>:nth-child(n+3){text-align:right}
+.net div{position:relative;height:16px}.net div::after{content:"";position:absolute;left:50%;top:-8px;bottom:-8px;width:1px;background:var(--ink)}.net i{position:absolute;top:0;bottom:0;background:var(--c);border-radius:0 7px 7px 0}.net .c2{border-radius:7px 0 0 7px}.net.h{font-weight:700}.net.h span:nth-child(2){text-align:center}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;text-decoration:underline;font-size:15px}.scroll{overflow-x:auto}
+.job+.job{margin-top:22px}.job p{margin-top:2px}
+@media(max-width:760px){.g,.top{grid-template-columns:minmax(0,1fr)}.c{padding:18px}.hi{padding:32px 22px}h2{font-size:30px}table{font-size:15px}th,td{padding-left:4px}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:14px}.plot svg{height:230px}}
+.duo section{display:flex;flex-direction:column}.duo .c{flex:1}.duo dl{grid-template-columns:130px minmax(0,1fr)}.duo+section .c p+p{margin-top:8px}@media(max-width:760px){.duo{gap:0}.duo dl{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><div class="page">
+<nav aria-label="Main"><a href="#dashboards">Dashboards</a><a href="#excel">Excel models</a><a href="#apps">Internal apps</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<header><div class="hi"><h1>Esthy Belinda Leskona</h1><p class="role">Data analyst in Bali, Indonesia</p></div>
+<div class="g top"><div class="c"><p>I work at a German e&#8209;commerce company that sells on Amazon, eBay, Kaufland and Otto. I build the Power BI dashboards for sales, profit and stock, using SQL, Power Query and Excel.</p><p>I’m looking for a full-time remote role.</p><p><a href="mailto:leskonaethy@gmail.com">leskonaethy@gmail.com</a><br><a href="https://www.linkedin.com/in/esthybelinda">linkedin.com/in/esthybelinda</a></p></div>
+<div class="c p"><p>For me, working with data is a personal challenge: solving a problem and finding an answer nobody had yet.</p></div></div></header>
+<section><h2>How I work with data</h2><div class="c"><dl>
+<dt>Source</dt><dd>Company data from the Tricoma application, plus Amazon Seller Central reports. In Tricoma I export and import data and reports, check stock and create purchase order data.</dd>
+<dt>Query</dt><dd>Navicat and SQL to get data out of the database</dd>
+<dt>Verify</dt><dd>Query results checked against the data in Tricoma</dd>
+<dt>Prepare</dt><dd>Excel and Power Query to clean and combine Amazon, eBay, Kaufland and Otto</dd>
+<dt>Report</dt><dd>Power BI pages for management, plus weekly and monthly marketplace financial reports</dd>
+<dt>Test</dt><dd>Statistical analysis of A/B test results</dd></dl></div></section>
+<section id="dashboards"><h2>Power BI dashboards</h2><div>
+<p class="lead">I built these dashboards from scratch in my current job. The versions here are simplified, and all their numbers are made up to protect company data.</p>
+<div class="c"><h3>Units sold per month, by marketplace</h3><p>One product category across four marketplaces. Pick a marketplace to highlight it.</p>
+<div class="pick" id="pick" role="group" aria-label="Highlight a marketplace"></div>
+<div class="plot"><svg id="line" role="img" aria-label="Monthly units sold on Amazon, eBay, Kaufland and Otto. The figures are in the table below."></svg></div><p class="read" id="read" aria-live="polite"></p><div class="kp" id="kp"></div>
+<details><summary>Show the numbers as a table</summary><div class="scroll"><table id="months"></table></div></details></div>
+<div class="g"><div class="c"><h3>Sales by channel</h3><p>My Power BI page breaks phone case and phone glass sales down by year and month, with separate columns for all sales, non-FBA, non-Amazon and eBay. Comparing the columns shows how much each channel adds. Here is that split for phone cases, in units per quarter.</p>
+<div class="legend"><span class="a">Amazon FBA</span><span class="b">Amazon, merchant-fulfilled</span><span class="c2">eBay</span><span class="d">Other marketplaces</span></div><div id="mix"></div>
+<details><summary>Show the numbers as a table</summary><div class="scroll"><table id="mixt"></table></div></details></div>
+<div class="c"><h3>Amazon gross profit, FBA and FBM</h3><p>This page compares orders fulfilled by Amazon (FBA) with orders fulfilled by the merchant (FBM). Gross profit is revenue minus cost of goods sold and credit notes. Amazon fees and ad costs are not deducted.</p>
+<div class="legend"><span class="c2">Cost of goods sold</span><span class="b">Credit notes</span><span class="a">Gross profit</span></div><p class="note" style="margin:0">Share of each €100 of revenue</p><div id="profit"></div></div></div>
+<div class="c"><h3>Monthly warehouse stock</h3><p>This page tracks items booked in, transferred and booked out each month, next to the month-end stock for non-FBA goods. Net change is incoming items minus transfers and outgoing items.</p>
+<div class="legend"><span class="a">Stock went up</span><span class="c2">Stock went down</span></div>
+<div class="net h"><span>Month</span><span>Net change</span><span>Items</span><span>Stock</span></div><div id="net"></div></div></div></section>
+<section id="excel"><h2>Excel models</h2><div>
+<div class="g cols"><div><div class="c"><h3>Import cost calculator</h3><p>I built this file for shared sea shipments from China to Germany. It turns the supplier’s USD price into a full cost per unit in EUR.</p>
+<ul><li>Freight, truck delivery and customs clearance are split by each product’s share of the shipment volume.</li><li>Customs duty is split by product category and value.</li><li>Control checks compare the product totals with the total costs.</li></ul>
+<table id="cost"></table><p class="note" id="check"></p><p class="note">Simplified example in EUR per unit. All products and numbers are made up.</p>
+</div><div class="c"><h3>FBA replenishment check</h3><p>I prepare the restock lists for Amazon FBA. Lookups match each SKU to its barcode, warehouse stock and shelf, and flag items without enough stock. For those, I usually send half of the requested quantity. Based on sales per day, I make sure the warehouse keeps enough stock until new goods arrive.</p>
+<table><thead><tr><th>SKU</th><th>Request</th><th>Stock</th><th>Check</th><th>Send</th></tr></thead><tbody><tr><td>CASE-01</td><td>5</td><td>24</td><td>Enough</td><td>5</td></tr><tr><td>CASE-02</td><td>3</td><td>18</td><td>Enough</td><td>3</td></tr><tr><td>GLASS-01</td><td>8</td><td>6</td><td><b>Too low</b></td><td><b>4</b></td></tr><tr><td>CASE-03</td><td>4</td><td>15</td><td>Enough</td><td>4</td></tr></tbody></table><p class="note">Example list. All SKUs and numbers are made up.</p>
+</div></div><div><div class="c"><h3>Amazon Ads record</h3><p>In Amazon Ads we can only look back three months, so I keep my own monthly record. It stores spend, sales, impressions, clicks and orders, then works out ACoS (ad spend as a share of ad sales), ROAS, cost per click and conversion rate.</p>
+<p>I managed the campaigns from May 2025 to January 2026 and took them on again in October 2026.</p></div>
+<div class="c"><h3>Example: ACoS by month against a 30% target</h3><div class="legend"><span class="a">On target</span><span class="c2">Above target</span></div><div id="ads"></div><p class="note" id="adsum"></p><p class="note">Made-up numbers, not the actual result.</p></div></div></div></section>
+<section id="apps"><h2>Internal applications</h2><div class="c">
+<p>The company keeps its internal tools in one company portal. I am data analyst and project manager for three of them. 80% of the purchasing app roadmap has been delivered.</p>
+<p>I define features and user needs, prepare and check the data, assign tasks to developers and track progress, then test and report bugs. I also coordinate between the developers and business stakeholders.</p>
+<dl class="gap"><dt>Purchasing app</dt><dd>Products, stock and sales next to open purchase orders, replenishments and booked items. Orders are placed here too.</dd><dt>Product data app</dt><dd>Product list and product compatibility.</dd><dt>Finance app</dt><dd>Amazon finance data: marketplace charges, taxes and storage fees.</dd></dl></div></section>
+<section id="experience"><h2>Experience</h2><div class="c">
+<div class="job"><h3>German e&#8209;commerce company, Bali (hybrid)</h3><p>May 2025 to present</p><p>Data Analyst, Amazon PPC Officer and Junior Project Manager, with purchasing and accounting support</p></div>
+<div class="job"><h3>PT China Life Insurance Indonesia, Jakarta</h3><p>October 2019 to April 2025</p><p>Data Specialist, Insurance Operations and Policy Administration Specialist</p>
+<ul><li>Automated data entry and verification: 70% higher processing efficiency and 30% fewer manual errors</li><li>Built dynamic dashboards for monthly reports: 60% less time to update</li><li>Wrote new SQL queries: 50% faster data extraction</li></ul></div>
+<div class="job"><h3>Statistics Indonesia (BPS), Maluku</h3><p>March 2015 to February 2018</p><p>Statistics field enumerator, freelance</p></div>
+<div class="job"><h3>Other roles in Maluku</h3><p>2015 to 2018</p><p>Social assistance program facilitator (Ministry of Social Affairs), project estimator and planning analyst, and site supervisor</p></div></div></section>
+<div class="g duo"><section><h2>Tools</h2><div class="c"><dl><dt>Dashboards</dt><dd>Power BI</dd><dt>Databases</dt><dd>SQL, PostgreSQL, Navicat</dd><dt>Spreadsheets</dt><dd>Excel (VBA, macros), Power Query</dd><dt>Data sources</dt><dd>Tricoma, Amazon Seller Central, Amazon Ads, eBay, Kaufland, Otto</dd><dt>Coordination</dt><dd>Asana</dd></dl></div></section>
+<section><h2>Education</h2><div class="c"><dl><dt>Bachelor’s degree</dt><dd>Civil Engineering, Institut Teknologi Budi Utomo, Jakarta. GPA 3.57</dd><dt>Diploma (D3)</dt><dd>Civil Engineering, Politeknik Negeri Ambon. GPA 3.41</dd></dl></div></section>
+</div>
+<section id="contact"><h2>Contact</h2><div class="c p"><p>Email me at <a href="mailto:leskonaethy@gmail.com">leskonaethy@gmail.com</a> or find me on <a href="https://www.linkedin.com/in/esthybelinda">LinkedIn</a>.</p><p>I’m in Bali (UTC+8). My hours are flexible and can overlap with US or European time zones.</p></div></section>
+</div>
+<script>{
+// All data below is made up for illustration
+const $=i=>document.getElementById(i),sum=a=>a.reduce((x,y)=>x+y,0),f=x=>x.toLocaleString('en-US').replace('-','\u2212');
+const M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const sales={Amazon:[120,132,141,156,165,183,174,189,198,210,252,270],eBay:[114,108,123,117,126,120,132,129,123,135,156,147],Kaufland:[54,60,57,69,72,66,78,81,75,84,102,102],Otto:[99,105,96,108,114,105,117,111,120,123,144,138]};
+const names=Object.keys(sales),total=sum(names.map(n=>sum(sales[n])));let on='Amazon',at=11;
+$('pick').innerHTML=names.map(n=>`<button type="button" data-n="${n}">${n}</button>`).join('');
+function draw(){
+ const s=$('line'),W=s.clientWidth,H=s.clientHeight,L=34,R=74,T=12,B=26,x=i=>L+i*(W-L-R)/11,y=v=>H-B-v/300*(H-T-B);
+ const ends=names.map(n=>({n,y:y(sales[n][11])})).sort((a,b)=>a.y-b.y);ends.forEach((e,i)=>{if(i)e.y=Math.max(e.y,ends[i-1].y+17)});
+ const order=[...names.filter(n=>n!==on),on];
+ s.innerHTML=[0,100,200,300].map(v=>`<path d="M${L} ${y(v)}H${W-R}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`).join('')
+ +M.map((m,i)=>i%(W<520?3:1)&&i!==11||(W<520&&i===9)?'':`<text x="${x(i)}" y="${H-5}" text-anchor="middle">${m}</text>`).join('')
+ +`<path d="M${x(at)} ${T}V${H-B}" stroke="var(--ink)" stroke-dasharray="3 4"/>`
+ +order.map(n=>`<polyline points="${sales[n].map((v,i)=>x(i)+','+y(v)).join(' ')}" fill="none" stroke="${n===on?'var(--peach)':'var(--mute)'}" stroke-width="${n===on?4:1.5}" stroke-linejoin="round"/>`).join('')
+ +`<circle cx="${x(at)}" cy="${y(sales[on][at])}" r="6" fill="var(--peach)" stroke="var(--ink)" stroke-width="2"/>`
+ +ends.map(e=>`<text x="${W-R+10}" y="${e.y+4}" ${e.n===on?'style="font-weight:600"':''}>${e.n}</text>`).join('');
+ $('read').textContent=M[at]+': '+names.map(n=>`${n} ${sales[n][at]}`).join(', ')+' units';
+}
+function pick(n){on=n;const a=sales[n],t=sum(a),h=sum(a.slice(6))/sum(a.slice(0,6))-1;
+ for(const b of $('pick').children)b.setAttribute('aria-pressed',b.dataset.n===n);
+ $('kp').innerHTML=[[f(t),`${n} units, Jan to Dec`],[Math.round(t/total*100)+'%','share of all units'],['+'+Math.round(h*100)+'%','second half vs first half']].map(([v,l])=>`<div><div class="big">${v}</div><p>${l}</p></div>`).join('');draw()}
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.n)});
+const move=e=>{const r=$('line').getBoundingClientRect(),i=Math.max(0,Math.min(11,Math.round((e.clientX-r.left-34)/(r.width-108)*11)));if(i!==at){at=i;draw()}};
+$('line').addEventListener('pointermove',move);$('line').addEventListener('pointerdown',move);
+pick(on);const ro=new ResizeObserver(draw);ro.observe($('line'));
+const tr=(h,v,t='td')=>`<tr><${t}>${h}</${t}>${v.map(c=>`<${t}>${c}</${t}>`).join('')}</tr>`;
+$('months').innerHTML='<thead>'+tr('Month',names,'th')+'</thead><tbody>'+M.map((m,i)=>tr(m,names.map(n=>sales[n][i]))).join('')+tr('Total',names.map(n=>f(sum(sales[n]))),'th')+'</tbody>';
+// Columns as in the report: all, non-FBA, non-Amazon, eBay
+const cases=[[[900,760,700,360],[960,800,730,385],[1020,840,770,410],[1200,980,890,480]],[[1080,880,800,430],[1140,920,830,455],[1230,980,880,490],[1440,1130,1010,575]]];
+$('mix').innerHTML=cases.map((yr,k)=>`<div class="yr">Year ${k+1}</div>`+yr.map(([a,nf,na,eb],q)=>{const p=[a-nf,nf-na,eb,na-eb],l=['Amazon FBA','Amazon, merchant-fulfilled','eBay','Other marketplaces'];return `<div class="bar"><span>Q${q+1}</span><div>${p.map((v,i)=>`<i class="${['a','b','c2','d'][i]}" style="width:${v/1440*100}%" title="${l[i]}: ${v} units"></i>`).join('')}</div><b>${f(a)}</b></div>`}).join('')).join('');
+$('mixt').innerHTML='<thead>'+tr('Quarter',['FBA','Merchant','eBay','Other','All'],'th')+'</thead><tbody>'+cases.flatMap((yr,k)=>yr.map(([a,nf,na,eb],q)=>tr(`Y${k+1} Q${q+1}`,[a-nf,nf-na,eb,na-eb,f(a)]))).join('')+'</tbody>';
+const am={'FBA, fulfilled by Amazon':[96000,39000,4450],'FBM, fulfilled by the merchant':[41200,17700,2180]};
+$('profit').innerHTML=Object.entries(am).map(([n,[r,c,k]])=>{const p=[c,k,r-c-k].map(v=>v/r*100);return `<div class="split"><b>${n}</b><div><i class="c2" style="width:${p[0]}%">€${p[0].toFixed(0)}</i><i class="b" style="width:${p[1]}%" title="Credit notes: €${p[1].toFixed(0)}"></i><i class="a" style="width:${p[2]}%">€${p[2].toFixed(0)}</i></div><p class="note" style="margin-top:6px">Revenue €${f(r)}, product costs €${f(c)}, credit notes €${f(k)}, gross profit €${f(r-c-k)}</p></div>`}).join('');
+const inn=[900,1400,700,950,1100,1300,800,900,1000,1200,1500,700],mov=[40,60,30,50,40,20,30,60,20,50,40,30],out=[880,900,920,940,960,950,930,980,1000,1050,1250,1200];let stock=5000;
+$('net').innerHTML=M.map((m,i)=>{const n=inn[i]-mov[i]-out[i],w=Math.abs(n)/540*50;stock+=n;return `<div class="net"><span>${m}</span><div><i class="${n<0?'c2':'a'}" style="width:${w}%;${n<0?'right':'left'}:50%"></i></div><span>${n>0?'+':''}${f(n)}</span><span>${f(stock)}</span></div>`}).join('');
+const spend=[620,580,640,700,690,610,560,600,650,720,840,780],adSales=[2140,2070,2060,2120,2230,2100,2000,1940,2240,2400,2710,2690];
+$('ads').innerHTML=M.map((m,i)=>{const a=spend[i]/adSales[i]*100;return `<div class="bar"><span>${m}</span><div><i class="${a>30?'c2':'a'}" style="width:${a/36*100}%" title="Spend €${spend[i]}, sales €${f(adSales[i])}"></i></div><b>${a.toFixed(1)}%</b></div>`}).join('');
+$('adsum').textContent=`Full year: €${f(sum(spend))} spend, €${f(sum(adSales))} ad sales, ACoS ${(sum(spend)/sum(adSales)*100).toFixed(1)}%.`;
+const goods=[{n:'Case A',q:2000,usd:1.5,vol:.5,cat:'case'},{n:'Case B',q:1500,usd:1,vol:.3,cat:'case'},{n:'Glass C',q:1000,usd:2,vol:.2,cat:'glass'}],fx=1.25,freight=1500,truck=600,clear=150,duty={case:250,glass:60};
+for(const g of goods){g.a=g.usd/fx;g.b=g.a+freight*g.vol/g.q;g.c=g.b+truck*g.vol/g.q}
+for(const g of goods){const v=sum(goods.filter(x=>x.cat===g.cat).map(x=>x.c*x.q));g.d=g.c+clear*g.vol/g.q+duty[g.cat]*g.c/v}
+const row=(h,k,t)=>tr(h,goods.map(g=>(g[k]+1e-9).toFixed(2)),t);
+$('cost').innerHTML='<thead>'+tr('Price includes',goods.map(g=>g.n),'th')+'</thead><tbody>'+row('Product only','a')+row('+ sea freight','b')+row('+ truck delivery','c')+row('+ customs and duty','d','th')+'</tbody>';
+const got=Math.round(sum(goods.map(g=>g.d*g.q))),want=Math.round(sum(goods.map(g=>g.a*g.q))+freight+truck+clear+duty.case+duty.glass);
+$('check').textContent=`Control check: €${f(got)} across all products, €${f(want)} in total costs. ${got===want?'They match.':'They do not match.'}`;
+}</script>
+</body></html>
